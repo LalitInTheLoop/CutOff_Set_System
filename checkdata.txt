@@ -1,0 +1,100 @@
+Kritan Lamichhane,Kaski,1
+Nikunj Bhusal,Kathmandu,2
+Avishek Neupane,Parbat,3
+Shubham Pathak,Mahottari,4
+Prajesh Subedi,Sunsari,5
+Subodh Gyawali,Banke,6
+Agraj Chapagain,Chitawan,7
+Sujal Dawadi,Chitawan,8
+Gaurav Sharan Kumar,Lalitpur,9
+Prashant Karki,Morang,10
+Yogendra Sharma Upadhyaya,Chitawan,11
+Ashwini Jha,Dhanusha,12
+Himanshu Chand,Baitadi,13
+Samrachana Sharma,Parbat,14
+Sanskar Ghimire,Arghakhanchi,15
+Sudip Shrestha,Ramechhap,16
+Rikison Rijal,Dhading,17
+Kushal Mishra,Jhapa,18
+Manjil Poudel,Kavrepalanchok,19
+Kapil Bhandari,Kaski,20
+Nischal Khatri,Makwanpur,21
+Nirjal Paudel,Makwanpur,22
+Bishal Sadhok Yadav,Siraha,23
+Shubha Sandesh Sharma Neupane,Dang,24
+Prem Ojha,Kanchanpur,25
+Gautam Kushwaha,Bara,26
+Shishir Khatiwada,Jhapa,27
+Abishek Parajuli,Morang,28
+Dhiraj Shrestha,Ramechhap,29
+Unique Kharel,Sindhupalchok,30
+Rasik Chapagain,Kathmandu,31
+Sparsha Bhusal,Arghakhanchi,32
+Janak Bhatta,Kailali,33
+Ashim Bastola,Kathmandu,34
+Basant Pangeni,Palpa,35
+Anup Chaulagain,Kavrepalanchok,36
+Shreyam Regmi,Makwanpur,37
+Anamol Khadka,Kathmandu,38
+Nishan Niraula,Bhojpur,39
+Ronit Shrestha,Kathmandu,40
+Mukesh Pangeni,Syangja,41
+Tekendra Joshi,Baitadi,42
+Lakshya Karn,Mahottari,43
+Ujjwal Kafle,Nawalparasi West,44
+Aanat Paudel,Kathmandu,45
+Animesh Dhakal,Chitawan,46
+Ganga Raj Adhikari,Morang,47
+Sujan Subedi,Terhathum,48
+Sabin Katwal,Okhaldhunga,49
+Aayush Lamsal,Nawalparasi East,50
+Ganesh Raj Pathak,Kailali,51
+Shasank Wagle,Makwanpur,52
+Safal Neupane,Lalitpur,53
+Shubham Mishra,Saptari,54
+Prayusha Pokhrel,Syangja,55
+Bibek B.K,Gorkha,56
+Prasam Aryal,Kathmandu,57
+Sushan Khanal,Gulmi,58
+Shreeyon Nepal,Nuwakot,59
+Ynanjan Ghimire,Jhapa,60
+Pratyush Shrestha,Kathmandu,61
+Supriya Karki,Morang,62
+Abhinit Pradhan,Kaski,63
+Abinaya Thapa,Kaski,64
+Samir Dhakal,Chitawan,65
+Prajwal Karki,Jhapa,66
+Bishleshan Paudel,Sarlahi,67
+Sujal Kumar Sah,Sarlahi,68
+Pratik Singh Thapa,Gulmi,69
+Karun Lamsal,Nuwakot,70
+Yujen Shrestha,Makwanpur,71
+Prajwal Rauniyar,Saptari,72
+Kumud Gautam,Morang,73
+Vikash Pokharel,Arghakhanchi,74
+Kishan Kumar Shah,Dhanusha,75
+Risarch Bhattarai,Arghakhanchi,76
+Aayush Regmi,Kathmandu,77
+Aayush Raj Poudel,Jhapa,78
+Aayush Dulal,Sindhupalchok,79
+Sujal Bhurtyal,Chitawan,80
+Samir Bhandari,Kaski,81
+David Thapa,Kathmandu,82
+Pramod Ghimire,Sankhuwasabha,83
+Pragyan Neupane,Kaski,84
+Aayush Bhandari,Gulmi,85
+Biplov Gc,Pyuthan,86
+Nirdesh Joshi,Kanchanpur,87
+Pramish Bhusal,Dang,88
+Prabesh Upadhya Rijal,Gulmi,89
+Sirjan Ghimire,Morang,90
+Ishan Ghimire,Dhading,91
+Binaya Pyakurel,Jhapa,92
+Rajendra Dhami,Kalikot,93
+Aayush Bhattarai,Morang,94
+Pradip Gyawali,Gulmi,95
+Pratip Kayasth,Morang,96
+Sushil Bam,Kalikot,97
+Pawan Adhikari,Kaski,98
+Debendra Mahato,Siraha,99
+Anurag Chaudhary,Saptari,100
